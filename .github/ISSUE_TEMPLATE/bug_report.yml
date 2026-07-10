@@ -1,0 +1,66 @@
+name: "🐛 Bug report"
+description: "Something in Timber isn't working the way it should"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Timber better. A few details go a long way.
+
+        **Please don't paste private reading content** — Timber keeps what you
+        read on your device, and so should this issue. A short description of
+        the article or file is plenty.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+      placeholder: "Playback stopped after the first paragraph and wouldn't resume…"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we make it happen again?
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app?
+      options:
+        - Reader / playback
+        - Voices (Apple, Piper, Kokoro, Kitten, Pocket…)
+        - Library / import (URL, PDF, RSS, share sheet)
+        - Timber Tabs (Mac companion)
+        - Settings / other
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Timber version
+      description: "Settings → About, at the bottom of the page."
+      placeholder: "e.g. 0.4.9 (build 150)"
+    validations:
+      required: true
+  - type: input
+    id: ios-version
+    attributes:
+      label: Device & iOS version
+      placeholder: "e.g. iPhone 15 Pro, iOS 18.5"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Screenshots, screen recordings, or a rough sense of how often it happens.
+    validations:
+      required: false

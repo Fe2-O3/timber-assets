@@ -1,0 +1,45 @@
+name: "💡 Feature request"
+description: "Suggest an idea or improvement for Timber"
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Timber is built around a few promises — private by default, useful for
+        free, and genuinely humane to read with. The best ideas tend to make one
+        of those truer. Tell us what you're picturing.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's the idea?
+      description: Describe the feature or change as you imagine it.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would it make easier?
+      description: The reading or listening moment it would improve.
+      placeholder: "When I save a long PDF, I'd like to…"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Timber?
+      options:
+        - Reader / playback
+        - Voices
+        - Library / import
+        - Timber Tabs (Mac companion)
+        - Accessibility
+        - Something new
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you've tried, or alternatives you've considered?
+    validations:
+      required: false

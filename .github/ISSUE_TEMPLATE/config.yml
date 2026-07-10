@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Discussions"
+    url: https://github.com/Fe2-O3/timber-assets/discussions
+    about: Questions, tips, and general chat about Timber.
+  - name: "👥 r/TimberReader"
+    url: https://reddit.com/r/TimberReader
+    about: The Timber community on Reddit.
+  - name: "🌐 timberreader.com"
+    url: https://timberreader.com
+    about: The app, the story, the voices, and how it works.
+  - name: "🔒 Privacy & accessibility"
+    url: https://timberreader.com/privacy.html
+    about: What Timber does and doesn't send off your device, and the accessibility work.
